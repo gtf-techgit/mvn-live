@@ -21,7 +21,7 @@
     "bootstrap": "^5.3.3",
     "ckeditor4-react": "^5.2.1",
     "g": "^2.0.1",
-    "gsap": "npm:@gsap/business@^3.12.5",
+    "gsap": "^3.12.5",
     "lottie-react": "^2.4.0",
     "lottie-web": "^5.12.2",
     "perfect-scrollbar": "^1.5.5",
